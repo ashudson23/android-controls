@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Android Controls</string>
+    <string name="accessibility_service_label">Android Controls (Volume Orientation)</string>
+    <string name="accessibility_service_summary">Swaps hardware volume up and down buttons based on screen rotation.</string>
+    <string name="accessibility_service_description">Intercepts hardware volume button presses when enabled and swaps Volume Up and Volume Down for the screen rotations you choose. Does not read screen content or collect data.</string>
+    <string name="tile_label">Volume Swap</string>
+    <string name="firewall_service_label">Android Controls Firewall</string>
+</resources>

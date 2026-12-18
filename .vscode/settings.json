@@ -1,0 +1,6 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "build.gradle.kts": "gradle.properties, gradlew, gradlew.bat, settings.gradle.kts, local.properties"
+  },
+}
